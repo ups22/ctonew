@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=64", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cex-data-feeds"
+version = "0.1.0"
+description = "Async data feeds for centralized exchanges with WebSocket and REST fallbacks"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{ name = "CTO.new AI Agent" }]
+keywords = ["crypto", "trading", "data feeds", "ccxt"]
+license = { text = "MIT" }
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent"
+]
+dependencies = [
+  "ccxt>=4.1.0"
+]
+
+[project.optional-dependencies]
+pro = ["ccxtpro"]
+test = ["pytest>=7.0.0", "pytest-asyncio>=0.21.0"]
+
+[tool.setuptools.packages.find]
+where = ["src"]

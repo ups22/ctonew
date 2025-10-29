@@ -1,0 +1,2 @@
+-r requirements.txt
+ccxtpro>=4.1.0
