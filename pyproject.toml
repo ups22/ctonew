@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=65", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dex-connector"
+version = "0.1.0"
+description = "Web3-based DEX connector with Uniswap and PancakeSwap integrations"
+readme = "README.md"
+authors = [{name = "CTO.new"}]
+requires-python = ">=3.10"
+dependencies = [
+    "web3>=6.11,<7",
+    "eth-account>=0.9,<0.10",
+]
+
+[project.optional-dependencies]
+test = [
+    "pytest>=7.4,<8",
+    "pytest-mock>=3.12,<4",
+    "eth-tester>=0.9,<0.10",
+]
+
+[tool.pytest.ini_options]
+addopts = "-q"
+testpaths = ["tests"]
